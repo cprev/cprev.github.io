@@ -7,3 +7,6 @@ temp/worktrees
 node_modules/
 dist/
 .astro/
+
+# Machine-local agent instruction symlink (absolute path; never committed)
+.ores/
